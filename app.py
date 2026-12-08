@@ -237,12 +237,7 @@ def get_invoices():
             for invoice in invoices
         ]
 
-        return jsonify({
-            "success": True,
-            "invoices": invoices,
-            "data": invoices,
-            "total": len(invoices)
-        })
+        return jsonify(invoices)
 
     except Error as error:
 
